@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4ead8">
+  <title>نسق &amp; Coffee | روابطنا</title>
+  <style>
+    :root { --cream:#f4ead8; --paper:#fffaf1; --ink:#34372b; --wine:#713b3d; --muted:#777365; --line:#e7dcc8; --gold:#c5a56a; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:radial-gradient(circle at 15% 5%,#fff9ed 0,transparent 34%),var(--cream); color:var(--ink); font-family:Tahoma,Arial,sans-serif; display:flex; align-items:center; justify-content:center; padding:28px 16px; }
+    .wrap { width:min(100%,460px); }
+    .card { background:rgba(255,250,241,.92); border:1px solid rgba(113,59,61,.12); border-radius:30px; padding:28px 24px 24px; box-shadow:0 20px 60px rgba(70,50,30,.10); text-align:center; position:relative; overflow:hidden; }
+    .card:before { content:""; position:absolute; inset:0 0 auto; height:7px; background:linear-gradient(90deg,var(--wine),#b38b68,var(--gold)); }
+    .brand { height:104px; display:grid; place-items:center; margin:8px auto 4px; color:var(--wine); }
+    .brand-mark { font-family:Georgia,"Times New Roman",serif; font-size:52px; line-height:1; }
+    .brand-sub { font-size:15px; letter-spacing:3px; margin-top:4px; }
+    h1 { font-size:25px; margin:8px 0 5px; letter-spacing:-.5px; }
+    .subtitle { color:var(--muted); font-size:14px; margin:0 0 24px; }
+    .links { display:grid; gap:12px; }
+    .link { display:flex; align-items:center; gap:14px; text-decoration:none; color:var(--ink); background:#fffdf8; border:1px solid var(--line); border-radius:17px; padding:14px 16px; min-height:66px; transition:.18s; box-shadow:0 4px 12px rgba(70,50,30,.035); }
+    .link:hover { transform:translateY(-2px); border-color:#cbb48e; box-shadow:0 9px 20px rgba(70,50,30,.08); }
+    .icon { width:40px; height:40px; border-radius:13px; display:grid; place-items:center; color:white; flex:none; }
+    .instagram { background:linear-gradient(135deg,#7650a5,#d94e77,#f0a34b); }
+    .snap { background:#f5d928; color:#242424; }
+    .tiktok { background:#171717; }
+    .linktext { text-align:right; flex:1; }
+    .linktext strong { display:block; font-size:16px; }
+    .linktext small { display:block; color:var(--muted); font-size:12px; margin-top:4px; }
+    .arrow { font-size:20px; color:#a69a83; }
+    .footer { margin:23px 0 0; color:#928875; font-size:11px; letter-spacing:.5px; }
+    @media(max-width:380px) { .card { padding:24px 17px; } .brand { height:88px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="brand" aria-label="شعار نسق &amp; Coffee">
+        <div>
+          <div class="brand-mark">نسق</div>
+          <div class="brand-sub">&amp; COFFEE</div>
+        </div>
+      </div>
+      <h1>نسق &amp; Coffee</h1>
+      <p class="subtitle">قهوة تجمعنا، وذوق يليق بكم ☕</p>
+      <nav class="links" aria-label="روابط التواصل">
+        <a class="link" href="https://www.instagram.com/miyas_jew?avpt=NW5kdGM3M3Uzb3Ri&amp;utm_source=qr" target="_blank" rel="noopener">
+          <span class="icon instagram">◎</span>
+          <span class="linktext"><strong>Instagram</strong><small>تابعونا وشاهدوا جديدنا</small></span>
+          <span class="arrow">←</span>
+        </a>
+        <a class="link" href="https://snapchat.com/t/VRZxZddm" target="_blank" rel="noopener">
+          <span class="icon snap">◆</span>
+          <span class="linktext"><strong>Snapchat</strong><small>لحظاتنا وتغطياتنا اليومية</small></span>
+          <span class="arrow">←</span>
+        </a>
+        <a class="link" href="https://www.tiktok.com/@ahmed_jewelry294?_r=1&amp;_t=ZS-9C2CAwgkiKy" target="_blank" rel="noopener">
+          <span class="icon tiktok">♪</span>
+          <span class="linktext"><strong>TikTok</strong><small>تابعوا مقاطعنا وأجواء المقهى</small></span>
+          <span class="arrow">←</span>
+        </a>
+      </nav>
+      <p class="footer">نسق &amp; COFFEE · أهلاً بكم دائماً</p>
+    </section>
+  </main>
+</body>
+</html>
